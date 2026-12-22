@@ -1,0 +1,5 @@
+{
+  "name": "gke-tools",
+  "description": "Helper commands for connecting to GKE Kubernetes clusters",
+  "version": "1.0.0"
+}
